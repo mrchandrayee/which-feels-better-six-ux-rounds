@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080f20"><title>Which Feels Better? — 6 UX Rounds</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<main class="app">
+<header><span class="brand">✳ MOTION / UI INTERFACE</span><span>WHICH FEELS BETTER?</span></header>
+<section class="intro"><div class="progress" id="progress"></div><p class="round" id="round">ROUND 1 / 6</p><h1 id="question">Which toggle feels better?</h1><p class="subtitle">Pick one. Then see why the motion matters.</p></section>
+<section class="choices" id="choices">
+<button class="choice" data-choice="A" id="choiceA"><span class="letter">A</span><span class="demo" id="demoA"></span><span class="mark">○</span></button>
+<button class="choice" data-choice="B" id="choiceB"><span class="letter">B</span><span class="demo" id="demoB"></span><span class="mark">○</span></button>
+</section>
+<div class="hint" id="hint">Pick one: <b>A</b> or <b>B</b>?</div>
+<section class="feedback" id="feedback" hidden><span class="tag" id="tag">SLOW-MO · SPRING + STRETCH</span><h2 id="answerTitle">B is the better choice.</h2><p id="answerText"></p><div class="actions"><button id="replay">↻ Replay motion</button><button id="next">Next round →</button></div></section>
+<section class="answer-key" id="answerKey" hidden><p class="eyebrow">WHICH FEELS BETTER · ANSWER KEY</p><h2>How many<br><em>did you get?</em></h2><div id="keyRows"></div><p class="score" id="score"></p><button id="restart">↻ Play again</button></section>
+<footer><span>HTML · CSS · JAVASCRIPT</span><span>6 INTERACTION STUDY</span></footer>
+</main><script src="app.js"></script></body></html>
